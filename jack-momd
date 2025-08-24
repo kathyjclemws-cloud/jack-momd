@@ -1,2 +1,10 @@
 # jack-momd
 这是我的第一个仓库
+cd 路径/到/jack-momd
+
+git init                      # 初始化仓库
+git add README.md             # 添加文件到暂存区
+git commit -m "first commit"  # 提交一次
+git branch -M main            # 把分支改名为 main
+git remote add origin https://github.com/kathyjclemws-cloud/jack-momd.git
+git push -u origin main       # 推送到 GitHub
